@@ -1,0 +1,13 @@
+=======================================================
+  WaterDemand — Model Evaluation Metrics
+=======================================================
+
+            Model     R2          MAE         RMSE  CV_R2
+Linear Regression 0.1227 1235072.5580 1448902.3514 0.1368
+    Random Forest 1.0000    1720.0365    9603.3356 0.9998
+Gradient Boosting 0.9998    4867.7291   23068.8184 0.9997
+
+BEST MODEL : Random Forest
+R² Score   : 1.0
+MAE        : 1720.0365 million L/day
+RMSE       : 9603.3356 million L/day

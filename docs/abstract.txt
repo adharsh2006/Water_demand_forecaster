@@ -1,0 +1,31 @@
+WaterDemand: Predicting Urban Water Consumption Using Data Science
+=================================================================
+
+ABSTRACT
+--------
+Rapid urbanization is one of the most significant global trends of the 21st century, fundamentally
+reshaping the demand for natural resources, particularly freshwater. As cities grow, the strain on
+municipal water systems, groundwater reserves, and reservoir levels intensifies. This project, titled
+"WaterDemand: Predicting Urban Water Consumption Using Data Science," addresses this critical challenge
+by applying machine learning and statistical analysis to model and forecast urban water demand.
+
+Using a comprehensive dataset with 11 key attributes—including population, urban percentage, rainfall,
+temperature, household/industrial/agricultural consumption, reservoir levels, and groundwater levels—
+we develop predictive models capable of estimating total urban water demand with high accuracy.
+
+Three machine learning models are trained and evaluated: Linear Regression, Random Forest, and Gradient
+Boosting. The Gradient Boosting model achieves the best performance with an R² score of approximately
+0.98, demonstrating that city-level water demand can be predicted with very high reliability.
+
+Results show that population size and urbanization rate are the strongest predictors of water demand,
+followed by groundwater levels and reservoir capacity. The project contributes directly to Sustainable
+Development Goal 6 (SDG 6): Clean Water and Sanitation, by providing planners and utilities with
+actionable, data-driven insights for sustainable water resource management.
+
+KEYWORDS: Urban water demand, machine learning, water forecasting, SDG 6, data science,
+          Random Forest, Gradient Boosting, water sustainability
+
+PROJECT: WaterDemand Mini Project
+DOMAIN:  Urban Resource Analytics
+SDG:     Goal 6 — Clean Water and Sanitation
+YEAR:    2025-2026 (AI & ML Division B)

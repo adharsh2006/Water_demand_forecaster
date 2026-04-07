@@ -1,0 +1,59 @@
+WaterDemand: Predicting Urban Water Consumption Using Data Science
+=================================================================
+
+PROBLEM STATEMENT
+-----------------
+
+BACKGROUND:
+Water is a fundamental human right and a critical resource for all life on Earth. Yet, with the world's
+urban population growing at an unprecedented rate—expected to reach 6.7 billion by 2050—cities face
+mounting pressure on their water supply infrastructure. Rapid urbanization leads to:
+
+  • Increased per-capita water consumption from growing households
+  • Higher industrial and commercial water usage
+  • Stress on reservoirs, aquifers, and groundwater tables
+  • Climate change-driven variability in rainfall and temperature
+  • Aging and insufficient water distribution infrastructure
+
+PROBLEM:
+City managers, urban planners, and water utilities currently rely on historical consumption averages
+and engineering projections to plan water supply. These approaches:
+
+  1. Do not account for complex, non-linear relationships between drivers
+  2. Fail to predict sudden demand spikes due to population or climate changes
+  3. Cannot scale to multi-variable simultaneous analysis
+  4. Lack the granularity needed for proactive resource management
+
+PROPOSED SOLUTION:
+This project applies supervised machine learning to predict Total Urban Water Demand from a
+multi-variable feature set:
+
+  → Population (urban)
+  → Urban Percentage
+  → Annual Rainfall
+  → Average Temperature
+  → Household Water Consumption
+  → Industrial Water Consumption
+  → Agricultural Water Consumption
+  → Reservoir Level
+  → Groundwater Level
+
+OBJECTIVES:
+  1. Develop an accurate predictive model for urban water demand
+  2. Identify key drivers of water demand through feature importance analysis
+  3. Generate actionable trend and forecast visualizations
+  4. Support data-driven sustainable resource allocation
+
+EXPECTED OUTCOMES:
+  • A trained ML model with R² ≥ 0.95
+  • Interactive visualizations of demand trends and forecasts
+  • Feature importance rankings for policy decision support
+  • Documented methodology for reproducibility and academic submission
+
+SDG ALIGNMENT:
+  → SDG 6: Clean Water and Sanitation
+     Target 6.4: Substantially increase water-use efficiency across all sectors
+
+PROJECT: WaterDemand Mini Project
+DOMAIN:  Urban Resource Analytics
+YEAR:    2025-2026 (AI & ML Division B)
